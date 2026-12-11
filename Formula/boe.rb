@@ -6,17 +6,17 @@
 class Boe < Formula
   desc "CLI for Built on Envoy"
   homepage "https://builtonenvoy.io"
-  version "0.7.0"
+  version "0.8.0"
   license "Apache-2.0"
   head "https://github.com/tetratelabs/built-on-envoy.git", branch: "main"
 
   base_url = "https://github.com/tetratelabs/built-on-envoy/releases/download/v#{version}"
 
   SHAS = {
-    "darwin_amd64" => "f2b9d0347e7a439eb069946d0b5b4c2175b6baf600e1ea523568d827283b1e0b",
-    "darwin_arm64" => "a508caf163fa8c328db311b23b875043a7b97fe9ee95ce3730a796b567dfe5c6",
-    "linux_amd64"  => "6bb8ba0b986b35e3de8b0a5e27bf4e5a6016e1226d22c820bedb6bea579ba815",
-    "linux_arm64"  => "3d031bff99d0a8e65ddfe554aa4b05b08a6a1c1d7534a94537778bc09eb1d926",
+    "darwin_amd64" => "37eb3c5823f811ab7883bcfdc6f391f344f9a3a374ba6b6fe3549ee5e164d803",
+    "darwin_arm64" => "4995a7af16905e5319c87c25e1751f87375e3bca790c775b34d8ea6b3b8f15b4",
+    "linux_amd64"  => "2cadb98ab6e6a53c4de6f20ed3716cf11e760111c08c865f4650b42e4b640426",
+    "linux_arm64"  => "4dd6e7c21a197f71aa5b81723b541b3301d205e1d296ef16daa25ec1437d06b1",
   }.freeze
 
   livecheck do
